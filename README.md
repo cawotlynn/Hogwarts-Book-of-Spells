@@ -2,6 +2,8 @@
 An interactive, voice-activated web spellbook set against an animated midnight view of Hogwarts Castle, the Black Lake, and the Forbidden Forest. 
 Speak or type an incantation to trigger custom visual effects and unroll an ancient parchment scroll detailing the spell's lore.
 
+🔗 **Live Demo:** [View on Netlify] https://hogwarts-spellbook.netlify.app/
+
 # ✨ Features
 
 * **🎙️ Voice-Activated Spellcasting:** Uses the Web Speech API so you can speak incantations aloud into your microphone to cast spells.
